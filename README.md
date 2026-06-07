@@ -1,5 +1,5 @@
 # Used-Car-Price-Prediction
-An end-to-end machine learning project that predicts used car prices from real-world vehicle listings. The project includes data preprocessing, feature engineering, regression, classification, and clustering techniques to analyze the automotive market.
+An end to end machine learning project that predicts used car prices from real world vehicle listings. The project includes data preprocessing, feature engineering, regression, classification, and clustering techniques to analyze the automotive market.
 
 ## Features
 
