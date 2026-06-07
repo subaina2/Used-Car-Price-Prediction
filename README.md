@@ -1,5 +1,6 @@
 # Used-Car-Price-Prediction
-An end to end machine learning project that predicts used car prices from real world vehicle listings. The project includes data preprocessing, feature engineering, regression, classification, and clustering techniques to analyze the automotive market.
+Developed an end to end machine learning pipeline for used car price prediction using Linear Regression, Random Forest, and XGBoost. Performed data preprocessing, feature engineering, classification, and clustering, then deployed the best-performing XGBoost model through an interactive Streamlit web application.
+
 
 ## Features
 
